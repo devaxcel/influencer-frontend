@@ -29,7 +29,6 @@ import {
   FeatureShowcase,
   HighlightedText1,
   HowItWorks,
-  OpenCampaigns,
   Photo,
   PlatformStrip,
   Reveal,
@@ -692,10 +691,6 @@ function Home() {
           </Reveal>
         </div>
       </section>
-
-      <div className="mt-16 sm:mt-24">
-        <OpenCampaigns />
-      </div>
 
       <div className="mx-auto max-w-6xl space-y-16 px-4 sm:space-y-24">
         <Benefits />
