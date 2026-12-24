@@ -23,17 +23,20 @@ export function ProfileTile({ person, hot = false }: { person: PersonSummary; ho
     >
       <Photo person={person} className="h-full w-full transition duration-700 group-hover:scale-110" />
       <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/10 to-transparent" />
-      {hot && (
-        <span className="absolute start-2 top-2 inline-flex items-center gap-1 rounded-full bg-amber-400 px-2 py-0.5 text-[10px] font-bold text-gray-900 shadow sm:start-3 sm:top-3 sm:px-3 sm:py-1 sm:text-xs">
-          <FontAwesomeIcon icon={faFire} />
-          {t('home.popularThisWeek', { defaultValue: 'Popular this week' })}
-        </span>
-      )}
-      {person.totalFollowers > 0 && (
-        <span className="absolute end-2 top-2 rounded-full bg-white/90 px-2 py-0.5 text-[10px] font-bold text-gray-900 shadow sm:end-3 sm:top-3 sm:px-3 sm:py-1 sm:text-xs">
-          {sub}
-        </span>
-      )}
+      {/* Tang card pe dono badge ek line mein nahi aate: followers wala neeche wali line pe chala jata hai */}
+      <div className="absolute inset-x-2 top-2 flex flex-wrap items-start justify-between gap-1 sm:inset-x-3 sm:top-3">
+        {hot && (
+          <span className="inline-flex items-center gap-1 whitespace-nowrap rounded-full bg-amber-400 px-2 py-0.5 text-[10px] font-bold text-gray-900 shadow sm:px-3 sm:py-1 sm:text-xs">
+            <FontAwesomeIcon icon={faFire} />
+            {t('home.popularThisWeek', { defaultValue: 'Popular this week' })}
+          </span>
+        )}
+        {person.totalFollowers > 0 && (
+          <span className={`whitespace-nowrap rounded-full bg-white/90 px-2 py-0.5 text-[10px] font-bold text-gray-900 shadow sm:px-3 sm:py-1 sm:text-xs ${hot ? '' : 'ms-auto'}`}>
+            {sub}
+          </span>
+        )}
+      </div>
       <div className="absolute inset-x-0 bottom-0 p-3 sm:p-4">
         <p className="flex items-center gap-1.5 font-display text-sm font-bold sm:gap-2 sm:text-lg">
           <span className="truncate">{person.name}</span>
