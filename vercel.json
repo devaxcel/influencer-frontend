@@ -101,6 +101,30 @@
       "destination": "https://influencer-backend-seven.vercel.app/api/seo/page/talent?lang=:lang"
     },
     {
+      "source": "/pricing",
+      "destination": "https://influencer-backend-seven.vercel.app/api/seo/page/pricing"
+    },
+    {
+      "source": "/:lang(ur|ar)/pricing",
+      "destination": "https://influencer-backend-seven.vercel.app/api/seo/page/pricing?lang=:lang"
+    },
+    {
+      "source": "/privacy",
+      "destination": "https://influencer-backend-seven.vercel.app/api/seo/page/privacy"
+    },
+    {
+      "source": "/:lang(ur|ar)/privacy",
+      "destination": "https://influencer-backend-seven.vercel.app/api/seo/page/privacy?lang=:lang"
+    },
+    {
+      "source": "/terms",
+      "destination": "https://influencer-backend-seven.vercel.app/api/seo/page/terms"
+    },
+    {
+      "source": "/:lang(ur|ar)/terms",
+      "destination": "https://influencer-backend-seven.vercel.app/api/seo/page/terms?lang=:lang"
+    },
+    {
       "source": "/:lang(ur|ar)",
       "destination": "https://influencer-backend-seven.vercel.app/api/seo/page/home?lang=:lang"
     },
@@ -141,8 +165,140 @@
       "destination": "https://influencer-backend-seven.vercel.app/api/:path*"
     },
     {
-      "source": "/(.*)",
-      "destination": "/index.html"
+      "source": "/newsletter/unsubscribe",
+      "destination": "/app.html"
+    },
+    {
+      "source": "/:lang(ur|ar)/newsletter/unsubscribe",
+      "destination": "/app.html"
+    },
+    {
+      "source": "/businesses/:id",
+      "destination": "/app.html"
+    },
+    {
+      "source": "/:lang(ur|ar)/businesses/:id",
+      "destination": "/app.html"
+    },
+    {
+      "source": "/managers/:id",
+      "destination": "/app.html"
+    },
+    {
+      "source": "/:lang(ur|ar)/managers/:id",
+      "destination": "/app.html"
+    },
+    {
+      "source": "/people/:slug/claim",
+      "destination": "/app.html"
+    },
+    {
+      "source": "/:lang(ur|ar)/people/:slug/claim",
+      "destination": "/app.html"
+    },
+    {
+      "source": "/people/:slug/report",
+      "destination": "/app.html"
+    },
+    {
+      "source": "/:lang(ur|ar)/people/:slug/report",
+      "destination": "/app.html"
+    },
+    {
+      "source": "/dashboard/:path*",
+      "destination": "/app.html"
+    },
+    {
+      "source": "/:lang(ur|ar)/dashboard/:path*",
+      "destination": "/app.html"
+    },
+    {
+      "source": "/my-profile/:path*",
+      "destination": "/app.html"
+    },
+    {
+      "source": "/:lang(ur|ar)/my-profile/:path*",
+      "destination": "/app.html"
+    },
+    {
+      "source": "/talents/:path*",
+      "destination": "/app.html"
+    },
+    {
+      "source": "/:lang(ur|ar)/talents/:path*",
+      "destination": "/app.html"
+    },
+    {
+      "source": "/agreements/:path*",
+      "destination": "/app.html"
+    },
+    {
+      "source": "/:lang(ur|ar)/agreements/:path*",
+      "destination": "/app.html"
+    },
+    {
+      "source": "/shortlists/:path*",
+      "destination": "/app.html"
+    },
+    {
+      "source": "/:lang(ur|ar)/shortlists/:path*",
+      "destination": "/app.html"
+    },
+    {
+      "source": "/admin/:path*",
+      "destination": "/app.html"
+    },
+    {
+      "source": "/:lang(ur|ar)/admin/:path*",
+      "destination": "/app.html"
+    },
+    {
+      "source": "/inbox",
+      "destination": "/app.html"
+    },
+    {
+      "source": "/:lang(ur|ar)/inbox",
+      "destination": "/app.html"
+    },
+    {
+      "source": "/notifications",
+      "destination": "/app.html"
+    },
+    {
+      "source": "/:lang(ur|ar)/notifications",
+      "destination": "/app.html"
+    },
+    {
+      "source": "/settings",
+      "destination": "/app.html"
+    },
+    {
+      "source": "/:lang(ur|ar)/settings",
+      "destination": "/app.html"
+    },
+    {
+      "source": "/login",
+      "destination": "/app.html"
+    },
+    {
+      "source": "/:lang(ur|ar)/login",
+      "destination": "/app.html"
+    },
+    {
+      "source": "/register",
+      "destination": "/app.html"
+    },
+    {
+      "source": "/:lang(ur|ar)/register",
+      "destination": "/app.html"
+    },
+    {
+      "source": "/forgot-password",
+      "destination": "/app.html"
+    },
+    {
+      "source": "/:lang(ur|ar)/forgot-password",
+      "destination": "/app.html"
     }
   ],
   "headers": [

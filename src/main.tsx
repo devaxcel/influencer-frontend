@@ -1,3 +1,4 @@
+import { Analytics } from '@vercel/analytics/react'
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import { BrowserRouter } from 'react-router-dom'
@@ -41,12 +42,11 @@ createRoot(document.getElementById('root')!).render(
         </ThemeProvider>
       </BrowserRouter>
       <AppToaster />
+      <Analytics />
     </QueryClientProvider>
   </StrictMode>,
 )
 
 
-requestAnimationFrame(() => {
-
-  setTimeout(hideInitialLoader, 2500) 
-})
+// App render hote hi loader hatao (koi banawti intezar nahi: page jaldi dikhe)
+requestAnimationFrame(hideInitialLoader)
